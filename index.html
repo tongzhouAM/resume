@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>周杰铭｜解决方案售前 · 工业 AI 检测 / 汽车 Tier1 / 机器人 EOL</title>
+<meta name="description" content="周杰铭，9 年 ToB/ToG 解决方案售前。工业 AI 声学检测 0→1 商业化：8 家客户 PoC、5 家签约；主导投标项目累计签约 1.2 亿+，中标率 58.3%。">
+<meta property="og:title" content="周杰铭｜解决方案售前">
+<meta property="og:description" content="工业 AI 检测 · 汽车 Tier1 · 机器人 EOL｜9 年 ToB/ToG｜8 家 PoC / 5 家签约｜1.2 亿+ 招投标签约">
+<meta property="og:type" content="profile">
+<style>
+  :root{
+    --ink:#17202a;
+    --navy:#123a6b;
+    --navy-2:#1d4e89;
+    --muted:#5b6573;
+    --line:#e3e7ee;
+    --paper:#f4f6f9;
+    --card:#ffffff;
+    --accent:#b4451f;
+    --accent-soft:#fdf3ee;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC",sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--navy);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:900px;margin:0 auto;padding:28px 20px 48px}
+
+  /* Hero */
+  .hero{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-left:4px solid var(--navy);
+    border-radius:10px;
+    padding:34px 36px 30px;
+    box-shadow:0 2px 14px rgba(18,58,107,.05);
+  }
+  .badge{
+    display:inline-flex;align-items:center;gap:7px;
+    background:var(--accent-soft);
+    color:var(--accent);
+    border:1px solid #f2d8cb;
+    border-radius:999px;
+    padding:4px 11px;
+    font-size:11px;font-weight:700;letter-spacing:.12em;
+    text-transform:uppercase;
+  }
+  .badge::before{
+    content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);
+    box-shadow:0 0 0 3px rgba(180,69,31,.12);
+  }
+  h1{
+    margin:16px 0 4px;
+    font-size:34px;
+    line-height:1.25;
+    letter-spacing:.04em;
+    font-weight:800;
+  }
+  h1 .en{font-size:17px;font-weight:500;color:var(--muted);letter-spacing:0;margin-left:8px}
+  .tagline{
+    margin:8px 0 0;
+    font-size:16.5px;
+    font-weight:600;
+    color:var(--navy);
+  }
+  .tagline .dot{color:#aab3c0;margin:0 7px;font-weight:400}
+  .meta{margin:6px 0 0;color:var(--muted);font-size:13.5px}
+  .links{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+  .links a{
+    display:inline-flex;align-items:center;gap:7px;
+    border:1px solid #cfd8e4;
+    background:#f8fafc;
+    color:var(--navy);
+    border-radius:7px;
+    padding:7px 12px;
+    font-size:13px;font-weight:600;
+  }
+  .links a:hover{background:#eef3f9;text-decoration:none}
+  .links svg{width:14px;height:14px;flex:none}
+
+  /* Stats */
+  .stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    margin:14px 0 0;
+  }
+  .stat{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:9px;
+    padding:15px 14px 13px;
+  }
+  .stat b{display:block;font-size:22px;line-height:1.2;color:var(--navy);font-weight:800;letter-spacing:.01em}
+  .stat span{display:block;margin-top:4px;font-size:11.5px;color:var(--muted);line-height:1.45}
+
+  /* Sections */
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:26px 32px;
+    margin-top:14px;
+  }
+  .sec-head{display:flex;align-items:baseline;gap:10px;margin:0 0 14px}
+  .sec-head .no{font-size:11px;font-weight:800;color:#9aa6b5;letter-spacing:.14em}
+  .sec-head h2{margin:0;font-size:17px;font-weight:800;color:var(--navy);letter-spacing:.03em}
+  .sec-head .hint{margin-left:auto;font-size:11.5px;color:#9aa6b5}
+  p{margin:0 0 9px}
+  p:last-child{margin-bottom:0}
+  .lead{font-size:14.5px;color:#2b3643}
+  .lead strong{color:var(--navy)}
+
+  /* Jobs */
+  .job{padding:16px 0 2px;border-top:1px solid var(--line)}
+  .job:first-of-type{border-top:0;padding-top:0}
+  .job-head{display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-items:baseline}
+  .job-head .org{font-size:15px;font-weight:800}
+  .job-head .role{display:block;font-size:13px;font-weight:600;color:var(--navy);margin-top:2px}
+  .job-head .date{font-size:12.5px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+  .job ul{margin:9px 0 0;padding-left:17px}
+  .job li{margin:3px 0;color:#2b3643}
+  .job li::marker{color:var(--navy-2)}
+  .job li b{color:#111c2a}
+
+  /* Projects */
+  .project{
+    margin:11px 0 0;
+    padding:13px 15px 12px;
+    background:#f8fafc;
+    border-left:3px solid var(--navy-2);
+    border-radius:0 7px 7px 0;
+  }
+  .project .pt{font-size:13.5px;font-weight:800;color:#14253a;margin-bottom:1px}
+  .project .tag{
+    display:inline-block;margin-left:7px;
+    font-size:10.5px;font-weight:600;color:var(--muted);
+    background:#eef2f7;border-radius:4px;padding:1px 6px;vertical-align:1px;
+  }
+  .project p{margin:3px 0 0;font-size:13.5px;color:#3a4655}
+
+  /* Skills */
+  .skill-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px 26px}
+  .skill-grid .k{font-size:13px;font-weight:800;color:var(--navy);margin-bottom:1px}
+  .skill-grid .v{font-size:13.5px;color:#2b3643}
+
+  /* Education */
+  .edu{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:7px 0;border-top:1px solid var(--line)}
+  .edu:first-of-type{border-top:0;padding-top:0}
+  .edu .school{font-weight:800;font-size:14px}
+  .edu .major{color:var(--muted);font-size:13px}
+  .edu .date{font-size:12.5px;color:var(--muted);white-space:nowrap}
+
+  /* Footer */
+  .foot{
+    margin-top:18px;padding:20px 4px 0;
+    text-align:center;color:var(--muted);font-size:12.5px;
+  }
+  .foot .open{color:var(--accent);font-weight:800;letter-spacing:.06em}
+  .foot .sep{margin:0 7px;color:#c7ced7}
+  .foot .note{margin-top:6px;color:#9aa6b5;font-size:11.5px}
+
+  @media (max-width:680px){
+    .wrap{padding:16px 12px 36px}
+    .hero{padding:24px 20px 22px}
+    h1{font-size:27px}
+    h1 .en{display:block;margin:2px 0 0}
+    .tagline{font-size:14.5px}
+    .stats{grid-template-columns:1fr 1fr}
+    .card{padding:20px 18px}
+    .job-head{grid-template-columns:1fr}
+    .job-head .date{order:-1;font-size:11.5px;color:#8b96a5}
+    .skill-grid{grid-template-columns:1fr}
+    .sec-head .hint{display:none}
+  }
+
+  @media print{
+    body{background:#fff;font-size:10.5pt}
+    .wrap{max-width:none;padding:0}
+    .hero,.card,.stat{box-shadow:none;border-color:#d8dde5}
+    .hero{border-left-width:3px}
+    .card,.hero{margin-top:10px;padding:16px 18px}
+    .job,.project,.edu{break-inside:avoid}
+    .links{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <span class="badge">Open to work</span>
+    <h1>周杰铭<span class="en">aMin</span></h1>
+    <p class="tagline">解决方案售前<span class="dot">·</span>工业 AI 检测<span class="dot">·</span>汽车 Tier1<span class="dot">·</span>机器人 EOL</p>
+    <p class="meta">上海<span class="dot">·</span>9 年 ToB/ToG<span class="dot">·</span>随时到岗</p>
+    <div class="links">
+      <a href="mailto:klauschou923@gmail.com" aria-label="发送邮件">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        klauschou923@gmail.com
+      </a>
+      <a href="https://x.com/Dorian_chouG" target="_blank" rel="noopener" aria-label="X 私信">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L2.8 2h6.5l4.4 5.8L18.9 2Zm-1.1 18h1.7L8.1 3.9H6.3L17.8 20Z"/></svg>
+        X 私信 @Dorian_chouG
+      </a>
+    </div>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><b>9 年</b><span>ToB / ToG 解决方案与售前</span></div>
+    <div class="stat"><b>8 → 5</b><span>客户 PoC → 签约（工业 AI 检测）</span></div>
+    <div class="stat"><b>1.2 亿+</b><span>主导投标项目累计签约</span></div>
+    <div class="stat"><b>58.3%</b><span>投标中标率（2022 年口径）</span></div>
+  </div>
+
+  <section class="card">
+    <div class="sec-head"><span class="no">01</span><h2>个人简介</h2></div>
+    <p class="lead">9 年 ToB/ToG、6 年+ 售前与解决方案，完整走通<strong>需求调研 → 方案设计 → 投标应答 → PoC 验证 → 交付移交</strong>全链路。</p>
+    <p class="lead">最近两年把工业 AI 声学检测从概念推到产线：推进 <strong>8 家客户 PoC、签约 5 家</strong>，覆盖汽车座椅导轨、压缩机、电磁阀等 EOL 检测场景。擅长把检测指标谈成可验收标准，把价值算成 ROI 账。</p>
+    <p class="lead">招标代理出身，熟悉评标逻辑，能从评分细则反推方案重点；会用大模型与智能体重构售前生产流程，已沉淀 30+ 份方案、20+ 份报告、6 份技术协议。</p>
+  </section>
+
+  <section class="card">
+    <div class="sec-head"><span class="no">02</span><h2>工作经历</h2><span class="hint">客户名称已脱敏</span></div>
+
+    <div class="job">
+      <div class="job-head">
+        <div><span class="org">巅峰表现（上海）科技有限公司</span><span class="role">解决方案负责人</span></div>
+        <div class="date">2026.03 — 2026.12</div>
+      </div>
+      <ul>
+        <li>主导工业 AI 声学检测（产线 EOL 异音检测 + 整车路试 NVH 分析）售前全流程；任期内推进 8 家客户 PoC、签约 5 家，覆盖座椅导轨、压缩机、电磁阀等零部件产线。</li>
+        <li>主导方案设计与边界界定：组织算法、硬件与实施团队评估传感器选型与布点、数据采集、现场噪声干扰及系统对接条件，明确方案范围与实施边界。</li>
+        <li>设计 PoC 验证口径：与客户约定样本范围、漏检率、误判率与检测节拍，依据测试结果收敛适用工况与实施前提，推动客户完成签约决策。</li>
+        <li>搭建售前体系：方案模板库、报价测算工具、ROI 模型、技术协议模板与竞品分析材料，形成可复用售前资产。</li>
+        <li>把 AI 工具嵌入售前全流程：设计客户调研 Skill、NVH 异音分析 Skill，搭建数字员工 Agent 体系（调研 / 方案 / 分析角色），流水线产出 30+ 份定制方案、20+ 份数据与调研报告、6 份技术协议。</li>
+      </ul>
+
+      <div class="project">
+        <div class="pt">某汽车座椅 Tier1 短轨 AI 异音检测<span class="tag">2026</span></div>
+        <p>梳理短轨异音检测需求与异音类型定义，完成传感器选型与布点；协调客户、我方与工装 / 自动化供应商三方，把采集、工装与 AI 判定集成到检测台。PoC 阶段用三工位数据对比定位系统性接触耦合缺陷（其中工位 2 存在漏检风险）与主频线谱干扰，提出工装与通道整改方案，保障各工位检测一致性。</p>
+      </div>
+
+      <div class="project">
+        <div class="pt">某新能源压缩机厂 EOL 检测 PoC<span class="tag">2026</span></div>
+        <p>主导 PoC 方案与分阶段实施计划，与客户确认样本规模（NG≥30）、NG 判定口径与验收标准；设计 Modbus TCP 系统对接方案与标准点位表，打通检测系统与产线控制系统；复用客户既有三轴传感器并适配 IEPE 接触式采集。</p>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div><span class="org">浙江欧凯智行车业股份有限公司</span><span class="role">售前工程师</span></div>
+        <div class="date">2023.06 — 2025.12</div>
+      </div>
+      <ul>
+        <li>面向海外共享出行运营商提供电动滑板车 / 电助力自行车售前技术支持，所支持项目均为百万元级；根据投放环境、续航、充换电方式与运维要求输出车型选型与配置建议。</li>
+        <li>负责新加坡市场从 0 到 1：技术方案本地化、认证对接与代理商开发培训，首批 300 辆定制车落地投放。</li>
+        <li>主导「智能路况识别」AI 视觉功能的需求定义与场景拆解，联合研发评估算法可行性，推动 AI 视觉落地为新车型功能。</li>
+        <li>支持俄罗斯市场 IoT 故障攻关：处理固件兼容、协议抓包等 20+ 集成问题；建立中英双语 FAQ / SOP / 备件清单，技术方案通过率 80%。</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div><span class="org">杭州金通科技集团股份有限公司</span><span class="role">售前工程师（大客户）</span></div>
+        <div class="date">2020.03 — 2023.06</div>
+      </div>
+      <ul>
+        <li>面向公共自行车与智慧出行项目编制建设方案，覆盖车辆、站点设备、管理平台与运维服务。</li>
+        <li>年均投标 30+ 个、中标率 58.3%，三年累计签约 1.2 亿元以上；主导某地级市公交智慧化项目（中标 970 万）的技术标编制与独立讲标答辩。</li>
+        <li>逐项拆解评分细则，编制技术响应表与设备配置清单；支持中标项目技术交底，移交设备配置、系统接口与验收要求。</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div><span class="org">浙江中诚工程管理科技有限公司</span><span class="role">招标代理专员</span></div>
+        <div class="date">2017.07 — 2020.02</div>
+      </div>
+      <ul>
+        <li>对接招标人，梳理招标范围、资格条件与评审办法，编制招标文件、公告及澄清材料。</li>
+        <li>跟进公告发布、开标评标、结果公示与资料归档；年均推进 30—40 个政府及市政机电项目（单项目 20 万—500 万），按期推进率 &gt;95%。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="sec-head"><span class="no">03</span><h2>能力结构</h2></div>
+    <div class="skill-grid">
+      <div><div class="k">AI 工具与场景</div><div class="v">Prompt 工程、Skill 设计、Agent 编排（Claude Code 等）、RAG 式知识库、大模型应用与方案场景化落地</div></div>
+      <div><div class="k">方案与投标</div><div class="v">需求调研、方案架构、技术标编制、评分细则拆解、讲标答辩、技术协议</div></div>
+      <div><div class="k">PoC 与验证</div><div class="v">验收口径设计（判定口径 / 样本 / 阈值）、现场勘察、ROI 测算</div></div>
+      <div><div class="k">现场与硬件</div><div class="v">传感器选型与布点、工装集成与隔振设计、数据采集与系统对接（Modbus / PLC）</div></div>
+      <div><div class="k">行业纵深</div><div class="v">汽车整车 / Tier1 / Tier2 产线质检、共享两轮出行、智慧公共出行</div></div>
+      <div><div class="k">语言</div><div class="v">中文母语；英语可工作沟通（CET-4），支持海外客户与代理商</div></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="sec-head"><span class="no">04</span><h2>教育背景</h2></div>
+    <div class="edu">
+      <div><div class="school">浙江大学宁波理工学院</div><div class="major">工程管理 · 本科（学士学位）</div></div>
+      <div class="date">2022 — 2024</div>
+    </div>
+    <div class="edu">
+      <div><div class="school">江苏海事职业技术学院</div><div class="major">软件技术 · 专科</div></div>
+      <div class="date">2014 — 2017</div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div><span class="open">OPEN TO WORK</span><span class="sep">|</span>解决方案售前 / 解决方案负责人<span class="sep">|</span>工业 AI 检测 · 汽车 Tier1 · 机器人 EOL</div>
+    <div style="margin-top:5px">klauschou923@gmail.com<span class="sep">·</span>X 私信 <a href="https://x.com/Dorian_chouG" target="_blank" rel="noopener">@Dorian_chouG</a></div>
+    <div class="note">公开版简历，客户名称已做脱敏处理 · 更新于 2026-12</div>
+  </footer>
+
+</div>
+</body>
+</html>
